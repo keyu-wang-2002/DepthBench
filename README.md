@@ -9,7 +9,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2609.32534-b31b1b.svg?style=flat-square)](https://arxiv.org/abs/2609.32534)
 [![hf_model](https://img.shields.io/badge/-Checkpoints-gray.svg?logo=huggingface&style=flat-square)](https://huggingface.co/aspect-ratio-scaling)
 [![Project Page](https://img.shields.io/badge/-Project-2ea44f.svg?style=flat-square)](https://keyu-wang-2002.github.io/DepthBench-Website/)
-[![Collections](https://img.shields.io/badge/-Community-6f42c1.svg?style=flat-square)](https://keyu-wang-2002.github.io/ScalingDepth/index.html)
+[![Collections](https://img.shields.io/badge/-Collection-6f42c1.svg?style=flat-square)](https://keyu-wang-2002.github.io/ScalingDepth/index.html)
 
 
 </div>
